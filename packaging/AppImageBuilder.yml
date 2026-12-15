@@ -1,0 +1,31 @@
+version: 1
+AppDir:
+  path: ./AppDir
+  app_info:
+    id: dev.aboutthislinux.AboutThisLinux
+    name: About This Linux
+    icon: about-this-linux
+    version: '@VERSION@'
+    exec: usr/bin/python3
+    exec_args: '-B "$APPDIR/usr/share/about-this-linux/about-this-linux.py" $@'
+  apt:
+    arch: [@DEBARCH@]
+    sources:
+      - sourceline: 'deb [arch=@DEBARCH@] https://deb.debian.org/debian bookworm main'
+        key_url: 'https://ftp-master.debian.org/keys/archive-key-12.asc'
+    include:
+      - python3
+      - python3-gi
+      - gir1.2-gtk-3.0
+      - librsvg2-common
+      - adwaita-icon-theme
+      - gsettings-desktop-schemas
+  runtime:
+    env:
+      PYTHONHOME: '${APPDIR}/usr'
+      PYTHONPATH: '${APPDIR}/usr/lib/python3/dist-packages'
+      PYTHONNOUSERSITE: '1'
+      GI_TYPELIB_PATH: '${APPDIR}/usr/lib/@TRIPLET@/girepository-1.0'
+AppImage:
+  arch: '@ARCH@'
+  file_name: 'About-This-Linux-@VERSION@-@ARCH@.AppImage'
