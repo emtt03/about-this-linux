@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=About This Linux
+GenericName=System Information
+GenericName[es]=Información del sistema
+Comment=View your computer’s hardware and Linux version
+Comment[es]=Consulta el hardware y la versión de Linux de tu equipo
+Exec=about-this-linux
+Icon=about-this-linux
+Terminal=false
+Categories=System;
+Keywords=hardware;system;memory;processor;graphics;
+Keywords[es]=hardware;sistema;memoria;procesador;gráficos;equipo;
+StartupWMClass=dev.aboutthislinux.AboutThisLinux
