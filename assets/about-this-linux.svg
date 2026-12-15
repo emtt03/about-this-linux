@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <title>About This Linux</title>
+  <defs>
+    <linearGradient id="frame" x2="0" y2="1">
+      <stop stop-color="#465670"/><stop offset="1" stop-color="#131d34"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="1" y2="1">
+      <stop stop-color="#19c4be"/><stop offset=".52" stop-color="#2464d9"/><stop offset="1" stop-color="#5531ad"/>
+    </linearGradient>
+    <linearGradient id="stand" x2="0" y2="1">
+      <stop stop-color="#536079"/><stop offset="1" stop-color="#c5d4e8"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#stand)" d="M50 87h28l3 21 13 3v5H34v-5l13-3z"/>
+  <rect x="32" y="111" width="64" height="6" rx="3" fill="#98abc8"/>
+  <rect x="5" y="13" width="118" height="82" rx="13" fill="#0d172c"/>
+  <rect x="5" y="10" width="118" height="82" rx="13" fill="url(#frame)"/>
+  <rect x="12" y="17" width="104" height="68" rx="7" fill="url(#glass)"/>
+  <path d="M12 72Q35 40 64 60T116 39V78Q116 85 109 85H19Q12 85 12 78Z" fill="#15185f" opacity=".29"/>
+  <circle cx="64" cy="51" r="23" fill="#f8fbff"/>
+  <circle cx="64" cy="39" r="4" fill="#1e48ae"/>
+  <path d="M58 50h6v14m-6 0h12" fill="none" stroke="#1e48ae" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
